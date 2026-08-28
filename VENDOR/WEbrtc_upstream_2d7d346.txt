@@ -1,0 +1,14 @@
+Upstream webrtc revision recorded for planned sync
+
+Upstream repository: https://github.com/maitrungduc1410/webrtc
+Upstream commit: 2d7d346588d47a68371d357f1ab942c7b55988bf
+Upstream commit URL: https://github.com/maitrungduc1410/webrtc/commit/2d7d346588d47a68371d357f1ab942c7b55988bf
+
+What this change is:
+- A lightweight bookkeeping file added to record the upstream revision and provide context for the full subtree sync.
+
+Next steps (requires confirmation):
+- Perform a full replacement of src/webrtc with the upstream tree at the above commit. This is a large operation and will replace many files.
+- After replacement, create a pull request from branch update/webrtc-2d7d346 into master with details of the upstream commits.
+
+If you want me to proceed with the full subtree sync now, reply "Proceed with full sync".
